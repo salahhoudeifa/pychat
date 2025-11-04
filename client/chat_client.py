@@ -4,9 +4,6 @@ import socket
 import json
 import base64
 
-sys.path.insert(0, '../server')
-import chat_server
-
 from cryptography.hazmat.primitives.asymmetric import rsa, padding
 from cryptography.hazmat.primitives import hashes
 from cryptography.hazmat.primitives import serialization
